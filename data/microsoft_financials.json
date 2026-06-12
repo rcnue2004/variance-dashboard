@@ -1,0 +1,200 @@
+{
+  "company": "Microsoft Corporation",
+  "ticker": "MSFT",
+  "units": "USD millions",
+  "note": "Actuals approximated from Microsoft 10-Q/10-K filings; budget layer is simulated (seeded ±3–12% variance) for FP&A demonstration purposes.",
+  "quarters": [
+    {
+      "quarter": "FY24 Q1",
+      "calendar": "Jul–Sep 2023",
+      "actual": {
+        "quarter": "FY24 Q1",
+        "calendar": "Jul–Sep 2023",
+        "revenue": 56517,
+        "cogs": 16302,
+        "rd": 6659,
+        "sgna": 6262,
+        "otherOpex": 400,
+        "da": 5443,
+        "netIncome": 22291
+      },
+      "budget": {
+        "revenue": 58973,
+        "cogs": 17555,
+        "rd": 6214,
+        "sgna": 5722,
+        "otherOpex": 435,
+        "da": 5040,
+        "netIncome": 24076
+      }
+    },
+    {
+      "quarter": "FY24 Q2",
+      "calendar": "Oct–Dec 2023",
+      "actual": {
+        "quarter": "FY24 Q2",
+        "calendar": "Oct–Dec 2023",
+        "revenue": 62020,
+        "cogs": 19623,
+        "rd": 7142,
+        "sgna": 7282,
+        "otherOpex": 480,
+        "da": 5926,
+        "netIncome": 21870
+      },
+      "budget": {
+        "revenue": 64452,
+        "cogs": 18347,
+        "rd": 7662,
+        "sgna": 6755,
+        "otherOpex": 497,
+        "da": 6113,
+        "netIncome": 24812
+      }
+    },
+    {
+      "quarter": "FY24 Q3",
+      "calendar": "Jan–Mar 2024",
+      "actual": {
+        "quarter": "FY24 Q3",
+        "calendar": "Jan–Mar 2024",
+        "revenue": 61858,
+        "cogs": 18505,
+        "rd": 7653,
+        "sgna": 7155,
+        "otherOpex": 440,
+        "da": 6380,
+        "netIncome": 21939
+      },
+      "budget": {
+        "revenue": 59888,
+        "cogs": 16935,
+        "rd": 7897,
+        "sgna": 6398,
+        "otherOpex": 384,
+        "da": 6045,
+        "netIncome": 22071
+      }
+    },
+    {
+      "quarter": "FY24 Q4",
+      "calendar": "Apr–Jun 2024",
+      "actual": {
+        "quarter": "FY24 Q4",
+        "calendar": "Apr–Jun 2024",
+        "revenue": 64727,
+        "cogs": 19684,
+        "rd": 8056,
+        "sgna": 8996,
+        "otherOpex": 460,
+        "da": 7080,
+        "netIncome": 22036
+      },
+      "budget": {
+        "revenue": 62685,
+        "cogs": 21097,
+        "rd": 7450,
+        "sgna": 8480,
+        "otherOpex": 521,
+        "da": 7365,
+        "netIncome": 20120
+      }
+    },
+    {
+      "quarter": "FY25 Q1",
+      "calendar": "Jul–Sep 2024",
+      "actual": {
+        "quarter": "FY25 Q1",
+        "calendar": "Jul–Sep 2024",
+        "revenue": 65585,
+        "cogs": 20116,
+        "rd": 7544,
+        "sgna": 6987,
+        "otherOpex": 400,
+        "da": 7430,
+        "netIncome": 24667
+      },
+      "budget": {
+        "revenue": 63041,
+        "cogs": 18583,
+        "rd": 8136,
+        "sgna": 7252,
+        "otherOpex": 433,
+        "da": 7704,
+        "netIncome": 23131
+      }
+    },
+    {
+      "quarter": "FY25 Q2",
+      "calendar": "Oct–Dec 2024",
+      "actual": {
+        "quarter": "FY25 Q2",
+        "calendar": "Oct–Dec 2024",
+        "revenue": 69632,
+        "cogs": 21799,
+        "rd": 7917,
+        "sgna": 7864,
+        "otherOpex": 460,
+        "da": 7920,
+        "netIncome": 24108
+      },
+      "budget": {
+        "revenue": 67510,
+        "cogs": 20410,
+        "rd": 8653,
+        "sgna": 7119,
+        "otherOpex": 489,
+        "da": 8229,
+        "netIncome": 23533
+      }
+    },
+    {
+      "quarter": "FY25 Q3",
+      "calendar": "Jan–Mar 2025",
+      "actual": {
+        "quarter": "FY25 Q3",
+        "calendar": "Jan–Mar 2025",
+        "revenue": 70066,
+        "cogs": 21503,
+        "rd": 8198,
+        "sgna": 7905,
+        "otherOpex": 440,
+        "da": 8320,
+        "netIncome": 25824
+      },
+      "budget": {
+        "revenue": 73896,
+        "cogs": 19359,
+        "rd": 8970,
+        "sgna": 7256,
+        "otherOpex": 395,
+        "da": 7767,
+        "netIncome": 30579
+      }
+    },
+    {
+      "quarter": "FY25 Q4",
+      "calendar": "Apr–Jun 2025",
+      "actual": {
+        "quarter": "FY25 Q4",
+        "calendar": "Apr–Jun 2025",
+        "revenue": 76441,
+        "cogs": 23967,
+        "rd": 8821,
+        "sgna": 9118,
+        "otherOpex": 480,
+        "da": 8710,
+        "netIncome": 27233
+      },
+      "budget": {
+        "revenue": 73116,
+        "cogs": 25852,
+        "rd": 9635,
+        "sgna": 8397,
+        "otherOpex": 460,
+        "da": 9108,
+        "netIncome": 23008
+      }
+    }
+  ]
+}
